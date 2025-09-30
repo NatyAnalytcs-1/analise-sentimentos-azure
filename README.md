@@ -12,7 +12,7 @@ Antes de mergulhar na prática, é importante entender como a IA interpreta a li
 - **Entidade:** Objetos ou elementos específicos sobre os quais a ação deve ser executada. (Ex: *"luz"*)
 - **Intenção:** O objetivo ou a ação que o usuário deseja realizar. (Ex: *"Acender"*)
 
-![Diagrama de Enunciado, Entidade e Intenção](imagens/linguageColoquial.PNG)
+![Diagrama de Enunciado, Entidade e Intenção](Imagens/linguageColoquial.PNG)
 
 Essa estrutura é a base para que os serviços de IA, como os do Azure, possam entender e responder a solicitações de forma eficaz.
 
@@ -27,7 +27,7 @@ O Azure oferece um conjunto robusto de ferramentas para trabalhar com linguagem 
 
 > 🔎 **Observação:** Embora mencionemos o Speech Studio, neste guia o foco será apenas no **Language Studio**.
 
-![Demonstração do Speech Studio para conversão de fala em texto](imagens/falaemTexto.PNG)
+![Demonstração do Speech Studio para conversão de fala em texto](Imagens/falaemTexto.PNG)
 
 ---
 
@@ -43,7 +43,7 @@ Para realizar a análise de sentimentos, precisamos primeiro criar um recurso de
 2. Na barra de busca ou no menu de serviços, procure por **"Serviços de IA do Azure"**.  
 3. Dentro da categoria de "Serviços de IA", localize e clique no serviço de **Idioma (Language Service)**.  
 
-   ![Localizando o serviço de Idioma no Portal do Azure](imagens/idioma.PNG)
+   ![Localizando o serviço de Idioma no Portal do Azure](Imagens/idioma.PNG)
 
 4. Clique em **"Criar"** para iniciar a configuração de um novo recurso de Idioma.  
 5. Preencha os detalhes necessários:  
@@ -77,7 +77,7 @@ Após a execução, o Language Studio exibirá uma análise detalhada:
 
 No exemplo da imagem abaixo, a ferramenta identificou que a opinião sobre o *"hotel"* era negativa devido ao *"serviço ruim"* (*poor service*).
 
-![Resultado da análise de sentimento e mineração de opinião](imagens/analiseSentimento.PNG)
+![Resultado da análise de sentimento e mineração de opinião](Imagens/analiseSentimento.PNG)
 
 ---
 
@@ -92,7 +92,7 @@ O **Azure AI Language Studio** permite extrair insights valiosos de textos não 
 - Avaliações de produtos e serviços.  
 - Suporte ao cliente e chatbots inteligentes.  
 
-Assim, a ferramenta se torna um recurso poderoso para transformar texto em **informações estratégicas**.
+Assim, a ferramenta se torna um recurso poderoso para transformar texto em **informações estratégicas**
 
 
 ---
